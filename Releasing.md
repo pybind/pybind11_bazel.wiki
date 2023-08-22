@@ -18,6 +18,6 @@ Because pybind11_bazel is "just" Bazel fu layered over pybind11, our convention 
   * From the [Releases](https://github.com/pybind/pybind11_bazel/releases) page, click the **Draft a new release** button.
   * On the **New release** page, select the new tag, attach the `.zip` and the `.tar.gz` for the new tag and click the **Publish release** button.
 
-* Tell junyer to poke the new release into BCR.
+* Tell @junyer to poke the new release into BCR.
   * https://github.com/bazelbuild/bazel-central-registry/tree/main/modules/pybind11_bazel
   * junyer still needs to document this step properly. ;)
