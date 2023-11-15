@@ -7,6 +7,8 @@ Because pybind11_bazel is "just" Bazel fu layered over pybind11, our convention 
 * Update the version number.
   * Update the `module()`'s X.Y.Z `version` number in `MODULE.bazel`.
     * **_Please double-check that this is the same as the pybind11 version number!_**
+    * The pybind11_bazel version should typically just be the pybind11 version,
+      but can end with `.bzl.<N>` if the Bazel plumbing was updated separately.
   * `git add`, `git commit`, `git push`
 
 * Create the new tag.
