@@ -14,11 +14,9 @@ Because pybind11_bazel is "just" Bazel fu layered over pybind11, our convention 
 * Create the new tag.
   * `git tag -a vX.Y.Z -m 'vX.Y.Z release'`
   * `git push --tags`
-  * From the [Tags](https://github.com/pybind/pybind11_bazel/tags) page, download the `.zip` and the `.tar.gz` for the new tag.
 
-* Create the new release.
-  * From the [Releases](https://github.com/pybind/pybind11_bazel/releases) page, click the **Draft a new release** button.
-  * On the **New release** page, select the new tag, attach the `.zip` and the `.tar.gz` for the new tag and click the **Publish release** button.
+* The new release will be created automatically via GitHub Actions.
+  * https://github.com/pybind/pybind11_bazel/blob/master/.github/workflows/release.yml
 
 * Tell junyer to poke the new release into BCR.
   * https://github.com/bazelbuild/bazel-central-registry/tree/main/modules/pybind11_bazel
